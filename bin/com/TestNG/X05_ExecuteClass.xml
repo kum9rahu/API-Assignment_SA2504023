@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="all test run">
+	<test name="run all the test from Tira Beauty">
+		<classes>
+			<class name="com.TestNG.D07_TiraBeauty_Assignment">
+			</class>
+		</classes>
+	</test>
+</suite>

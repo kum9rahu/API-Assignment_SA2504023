@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Parameter example">
+	<test name="Parameter test example">
+		<classes>
+			<class name="com.TestNG.D13_ParameterizationthrXML">
+			</class>
+		</classes>
+		<Parameters>
+			<parameter name="userName" value="student"></parameter>
+			<parameter name="userPassword" value="Password123"></parameter>
+
+		</Parameters>
+	</test>
+</suite>

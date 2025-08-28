@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Skip single test">
+	<test name="exclude single test case">
+		<classes>
+			<class name="com.TestNG.D07_TiraBeauty_Assignment">
+				<methods>
+					<exclude name="menLnkclick">
+
+					</exclude>
+
+				</methods>
+
+			</class>
+		</classes>
+	</test>
+</suite>

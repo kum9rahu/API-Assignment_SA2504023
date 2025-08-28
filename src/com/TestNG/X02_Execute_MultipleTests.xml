@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Multiple test Execution">
+	<test name="test02">
+		<classes>
+			<class name="com.TestNG.D07_TiraBeauty_Assignment">
+				<methods>
+					<include name="menLnkclick"></include>
+					<include name="skinLnkclick"></include>
+
+				</methods>
+
+			</class>
+		</classes>
+	</test>
+</suite>

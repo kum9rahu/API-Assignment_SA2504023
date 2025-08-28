@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Multiple class from differnt package ">
+<test name ="Run multiple class test">
+<classes>
+<class name="com.TestNG.D07_TiraBeauty_Assignment">
+</class>
+<class name="com.TestNG.D10_ORHRM_Loginlogout_DataProvider">
+</class>
+</classes>
+</test>
+</suite>

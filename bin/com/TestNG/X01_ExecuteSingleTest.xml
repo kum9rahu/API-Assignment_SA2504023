@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Executing single Test">
+	<test name="My first test">
+		<classes>
+			<class name="com.TestNG.D07_TiraBeauty_Assignment">
+				<methods>
+					<include name="mom_BabyLnkclick">
+					</include>
+				</methods>
+			</class>
+		</classes>
+	</test>
+</suite>

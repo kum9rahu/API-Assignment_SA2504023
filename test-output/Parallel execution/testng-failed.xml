@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="methods" name="Failed suite [parallel execution]">
+  <test thread-count="2" parallel="methods" name="my Test execution(failed)">
+    <classes>
+      <class name="com.TestNG.D12_TiraBeauty_ParallelExecution">
+        <methods>
+          <include name="MakeUpClick"/>
+          <include name="afterMethod"/>
+          <include name="beforeTest"/>
+          <include name="afterTest"/>
+          <include name="SkinClick"/>
+          <include name="beforeMethod"/>
+        </methods>
+      </class> <!-- com.TestNG.D12_TiraBeauty_ParallelExecution -->
+    </classes>
+  </test> <!-- my Test execution(failed) -->
+</suite> <!-- Failed suite [parallel execution] -->

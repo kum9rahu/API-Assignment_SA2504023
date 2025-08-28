@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="parallel execution" parallel="methods" thread-count="2">
+	<test name="my Test execution">
+		<classes>
+			<class name="com.TestNG.D12_TiraBeauty_ParallelExecution">
+			</class>
+		</classes>
+	</test>
+</suite>
